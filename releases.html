@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Palettes — Release Notes</title>
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<style>
+:root{--paper:#fbfaf2;--ink:#25241f;--muted:#5a584f;--line:#dfdfd2;--yellow:#f6d953;--focus:#005fcc;--font:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-underline-offset:4px}
+a:focus-visible{outline:3px solid var(--focus);outline-offset:4px;border-radius:6px}
+.wrap{width:min(1160px,calc(100% - 80px));margin-inline:auto}
+.site-header{position:sticky;top:0;z-index:20;background:rgba(251,250,242,.66);-webkit-backdrop-filter:saturate(170%) blur(18px);backdrop-filter:saturate(170%) blur(18px);border-bottom:1px solid rgba(223,223,210,.75)}
+.header-inner{display:flex;align-items:center;gap:32px;min-height:80px}
+.brand{display:inline-flex;align-items:center;gap:11px;font-size:24px;font-weight:760;letter-spacing:-.035em;line-height:1.1;text-decoration:none}
+.brand small{display:block;margin-top:4px;font-size:12px;letter-spacing:.01em;font-weight:550;color:var(--muted)}
+.main-nav{display:flex;gap:28px;margin-left:auto;font-size:14px;font-weight:600}
+.main-nav a{text-decoration:none;padding-block:12px}
+.main-nav a:hover{text-decoration:underline}
+.button{display:inline-flex;align-items:center;gap:12px;min-height:44px;padding:10px 20px;border-radius:100px;background:var(--ink);color:var(--paper);font-size:14px;font-weight:650;text-decoration:none}
+.button:hover{background:#080807}
+.doc{width:min(760px,calc(100% - 40px));margin:64px auto 96px}
+.doc h1{font-size:clamp(36px,4.4vw,54px);line-height:1.07;letter-spacing:-.055em;font-weight:760;margin:0 0 18px}
+.doc h2{font-size:26px;letter-spacing:-.035em;line-height:1.2;margin:48px 0 12px}
+.doc h3{font-size:18px;letter-spacing:-.02em;margin:30px 0 6px}
+.doc p,.doc li{color:var(--muted)}
+.doc p{margin:0 0 14px}
+.doc ul,.doc ol{padding-left:22px;margin:0 0 16px}
+.doc li{margin-bottom:8px}
+.doc strong{color:var(--ink)}
+.doc h4{font-size:16.5px;font-weight:650;letter-spacing:-.01em;margin:26px 0 4px;color:var(--ink)}
+.doc figure{margin:14px 0 16px}
+.doc figure img{display:block;max-width:100%;height:auto;border-radius:12px;border:1px solid var(--line);background:#fff}
+.doc code{font-family:ui-monospace,"SF Mono",Menlo,monospace;font-size:.88em;background:#efeee2;padding:1px 6px;border-radius:6px;color:var(--ink)}
+.doc .tag{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:100px;background:#efeee2;border:1px solid var(--line);font-size:12px;font-weight:650;letter-spacing:0;vertical-align:2px;color:var(--muted)}
+.site-footer{display:flex;align-items:center;gap:28px;padding-top:30px;padding-bottom:34px;border-top:1px solid var(--line)}
+.site-footer .brand{font-size:18px;gap:9px}
+.site-footer nav{display:flex;flex-wrap:wrap;gap:22px;margin-left:auto;font-size:13px;color:var(--muted)}
+.site-footer nav a{text-decoration:none;padding-block:10px}
+.site-footer>p{margin:0;font-size:12px;color:var(--muted)}
+@media (max-width:760px){.wrap{width:calc(100% - 32px)}.header-inner{min-height:64px;gap:12px}.brand{font-size:20px}.brand img{width:30px;height:30px}.main-nav{display:none}.button{margin-left:auto}.doc{margin:40px auto 64px}.site-footer{flex-wrap:wrap;gap:16px}.site-footer nav{order:3;width:100%;margin:0}.site-footer>p{margin-left:auto}}
+</style>
+</head>
+<body>
+<header class="site-header"><div class="wrap header-inner">
+<a class="brand" href="index.html"><img src="assets/logo.svg" width="40" height="40" alt=""><span>Palettes<small>Your efficient clipboard</small></span></a>
+<nav class="main-nav" aria-label="Main"><a href="index.html#features">Features</a><a href="index.html#privacy">Privacy</a><a href="index.html#pricing">Pricing</a><a href="support.html">Support</a></nav>
+<a class="button" href="https://apps.apple.com/app/id6824556120">Download <span>↗</span></a>
+</div></header>
+<main class="doc">
+<h1>Release Notes</h1>
+<p>What's in each version of Palettes.</p>
+<h2>Version 1.0.2</h2>
+<p><em>Requires macOS 14 or later.</em></p>
+<p>Palettes is a clipboard manager that helps you get more done with everything you copy. Click an item to copy it, then paste with ⌘V wherever you want.</p>
+<h3>Your clipboard history</h3>
+<ul><li>Search that forgives missing letters, with filters by app, type or tag, and filters you can save.</li><li>Group any page by type: Screenshots, Images, Links, Code, Colors, Text and more.</li><li>Text keeps its pictures when you copy it. Apps that only take text get just the text.</li><li>Turn any words in an item into a link. The link stays when you paste into Mail, Notes, Word or Gmail.</li><li>Take just what you need: a single line from a long item, or rows from a copied table.</li></ul>
+<figure><img src="assets/releases/1.0.1/whats-new-1.0.1-01-group-by-type.png" alt="A page in groups, Screenshots open on top" width="455" height="508" loading="lazy"></figure>
+<h3>Paste in your order</h3>
+<ul><li>Pick several items or single lines, then <strong>Copy Together</strong>, or <strong>One by One</strong>: every ⌘V pastes the next item.</li><li><strong>Paste Queue</strong> fills itself as you copy, and every ⌘V pastes the next one.</li></ul>
+<h3>Bookmarks</h3>
+<ul><li>Colorful tabs with sections, titles, tags, checklists and keyboard shortcuts.</li><li>The <strong>Bookmark Library</strong> shows every bookmark beside the panel, with search, sections and Spaces.</li><li>Drag an item onto a tab and hold it there: the bookmark opens, and you drop the item right into a section.</li><li>Duplicate items and sections, move a whole section to another bookmark, and add a task to any section.</li></ul>
+<figure><img src="assets/releases/1.0.1/whats-new-1.0.1-02-bookmarks-drawer-v4.png" alt="The Bookmark Library beside the panel" width="800" height="532" loading="lazy"></figure>
+<h3>Float</h3>
+<ul><li>Keep any item in its own small window, on top of the app you're working in.</li><li>Add notes to any text, follow a reading bar, and mark a line to come back to it.</li><li>Follow video tutorials: open a YouTube link in Float, write notes at the exact time, and jump back to any moment.</li><li>Drag a row out of the panel and hold still to open it in Float.</li></ul>
+<figure><img src="assets/releases/1.0.1/whats-new-1.0.1-05-video-tutorials.png" alt="The video Float with the timeline and timed notes" width="480" height="524" loading="lazy"></figure>
+<h3>Copy As, Reformat and images</h3>
+<ul><li><strong>Copy As</strong>: Title Case, other units, dates in any format, and more.</li><li><strong>Reformat rules</strong> from your own examples, and Automations that apply them as you copy.</li><li>Copy the text or a table out of a picture, a screenshot or a PDF, and search for words inside images.</li><li>The image editor: crop, mark up, rotate to any angle, and fix the perspective of a photo of a page.</li></ul>
+<figure><img src="assets/releases/1.0.1/whats-new-1.0.1-09-straighten.png" alt="Perspective: four corners on a photo of a table" width="820" height="600" loading="lazy"></figure>
+<h3>Make it yours</h3>
+<ul><li>Your own page color. Rows, Grid or Icons, and Minimal rows with thin lines instead of cards.</li><li>Every keyboard shortcut in Settings › Shortcuts, including Float Last Copy, Copy Last as Plain Text and Skip Now in Paste Queue.</li><li>Banners for the top of the panel, including your own photo.</li></ul>
+<h3>Private on your Mac</h3>
+<ul><li>No account, no cloud, no tracking. Your history is encrypted on your Mac.</li><li>Lock Palettes or a single bookmark with Touch ID.</li></ul>
+</main>
+<footer class="wrap site-footer">
+<a class="brand" href="index.html"><img src="assets/logo.svg" width="28" height="28" alt=""><span>Palettes</span></a>
+<nav aria-label="Footer"><a href="support.html">Support</a><a href="releases.html">Release Notes</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="mailto:paletteclipboard@gmail.com">Contact</a></nav>
+<p>© 2026 Palettes Efficient Clipboard</p>
+</footer>
+</body>
+</html>

@@ -30,6 +30,11 @@ a:focus-visible{outline:3px solid var(--focus);outline-offset:4px;border-radius:
 .doc ul,.doc ol{padding-left:22px;margin:0 0 16px}
 .doc li{margin-bottom:8px}
 .doc strong{color:var(--ink)}
+.doc h4{font-size:16.5px;font-weight:650;letter-spacing:-.01em;margin:26px 0 4px;color:var(--ink)}
+.doc figure{margin:14px 0 16px}
+.doc figure img{display:block;max-width:100%;height:auto;border-radius:12px;border:1px solid var(--line);background:#fff}
+.doc code{font-family:ui-monospace,"SF Mono",Menlo,monospace;font-size:.88em;background:#efeee2;padding:1px 6px;border-radius:6px;color:var(--ink)}
+.doc .tag{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:100px;background:#efeee2;border:1px solid var(--line);font-size:12px;font-weight:650;letter-spacing:0;vertical-align:2px;color:var(--muted)}
 .site-footer{display:flex;align-items:center;gap:28px;padding-top:30px;padding-bottom:34px;border-top:1px solid var(--line)}
 .site-footer .brand{font-size:18px;gap:9px}
 .site-footer nav{display:flex;flex-wrap:wrap;gap:22px;margin-left:auto;font-size:13px;color:var(--muted)}
@@ -46,22 +51,20 @@ a:focus-visible{outline:3px solid var(--focus);outline-offset:4px;border-radius:
 </div></header>
 <main class="doc">
 <h1>Palettes Privacy Policy</h1>
-<p><em>Effective October 21, 2026</em></p>
+<p><em>Effective December 5, 2026</em></p>
 <p><strong>Palettes does not collect, sell or share your data.</strong> There is no account, no analytics, no advertising and no tracking. We have no servers that receive your information.</p>
 <h2>What stays on your Mac</h2>
 <p>Everything you copy and everything you create in Palettes — clipboard history, images, files you copied, bookmarks, tags, titles, checklists and settings — is stored only on your Mac, inside the app's private sandbox folder. It is not uploaded anywhere.</p>
 <ul><li><strong>Encryption.</strong> Your history is encrypted on disk. The key is created on your Mac and kept in your Mac's Keychain.</li><li><strong>Recently Deleted</strong> is off by default. If you turn on "Keep deleted items for 48 hours", deleted items stay on your Mac for 48 hours so you can restore them.</li><li><strong>Backups</strong> are off by default. If you turn them on, they are saved on your Mac only.</li><li><strong>Export</strong> creates a file in a place you choose. You can protect it with a password; without one, the file is not encrypted, so keep it somewhere safe.</li><li><strong>Web page sources</strong> are off by default. If you turn on "Remember the web page each copy came from", the page address is saved with the item, on your Mac.</li><li><strong>Passwords and sensitive items:</strong> items that password managers mark as private are saved and shown like other items by default. In Settings › Privacy you decide whether they are shown, hidden, deleted after a while, or never saved, and which apps Palettes should ignore.</li></ul>
 <h2>When Palettes connects to the internet</h2>
 <p>Palettes works offline. It connects to the internet only in these cases, and only because you asked it to:</p>
-<ul><li><strong>Website icons (off by default).</strong> If you turn on "Download site icons (all bookmarks)" in the editor of a bookmark that opens a website, Palettes downloads the icon of each such website from the website itself. Like any visit to a website, the site can see your IP address. No clipboard content is ever sent.</li><li><strong>Palettes Pro.</strong> Starting the trial, buying Pro, restoring a purchase and checking whether Pro is active all go through the App Store on your Mac, which talks to Apple. We receive no personal information about you from Apple.</li><li><strong>Links and actions you click.</strong> Opening a link, an email address, a map, a phone number or a package tracking page hands it to your browser or to the right app. From that moment, that service's own privacy policy applies.</li></ul>
+<ul><li><strong>Website icons (off by default).</strong> If you turn on "Download site icons (all bookmarks)" in the editor of a bookmark that opens a website, Palettes downloads the icon of each such website from the website itself. Like any visit to a website, the site can see your IP address. No clipboard content is ever sent.</li><li><strong>Images in text copied from web pages (off by default).</strong> Chrome and some other browsers copy only links to a page's images, not the images themselves. If you turn on "Also download images from web pages" in Settings › General, Palettes downloads those images from the website right after you copy, so they're saved with the text. Like any visit to a website, the site can see your IP address and when the images were downloaded, and a tracking image in an email may report that the email was opened. Palettes downloads only over a secure connection (https), sends no cookies and no sign-in, doesn't keep tiny images, and never downloads for passwords and other sensitive copies or for apps you've told it to ignore. Nothing else from what you copied is sent.</li><li><strong>YouTube videos.</strong> Nothing loads until you open a YouTube link with "Watch in Float". Then that window loads YouTube's official embedded player in its privacy-enhanced mode (youtube-nocookie.com), and nothing is kept after you close it. YouTube can see your IP address and the video you watch, under Google's privacy policy. No clipboard content is sent, and your notes on a video stay on your Mac.</li><li><strong>Vimeo videos.</strong> Nothing loads until you open a Vimeo link with "Watch in Float". Then that window loads Vimeo's official embedded player with "Do Not Track" on, and nothing is kept after you close it. Vimeo can see your IP address and the video you watch, under Vimeo's privacy policy. No clipboard content is sent, and your notes on a video stay on your Mac.</li><li><strong>Links and actions you click.</strong> Opening a link, an email address, a map, a phone number or a package tracking page hands it to your browser or to the right app. From that moment, that service's own privacy policy applies.</li></ul>
 <h2>Other apps on your Mac</h2>
 <ul><li><strong>Contacts and Calendar.</strong> "Add to Contacts" and "Add to Calendar" create a file and open it in Contacts or Calendar, where you decide whether to add it. Palettes cannot read your contacts or calendars.</li><li><strong>Share.</strong> When you share an item, it goes only to the app or service you pick.</li><li><strong>Apple Shortcuts.</strong> Shortcuts you build can read items from Palettes and add to it. They run on your Mac, and what they do with the items is up to you.</li></ul>
 <h2>Permissions</h2>
 <p>All permissions are optional, and Palettes works without them.</p>
-<ul><li><strong>Accessibility:</strong> used only to paste the item you choose into the app you're typing in, by sending a single ⌘V. Palettes does not read your screen or other apps' content.</li><li><strong>Touch ID / your Mac password:</strong> if you turn on a lock, macOS checks your identity. Palettes never receives your fingerprint or password.</li><li><strong>Files and folders:</strong> Palettes opens only files you choose or copy yourself.</li><li><strong>Open at login:</strong> only if you turn it on.</li></ul>
+<ul><li><strong>Touch ID / your Mac password:</strong> if you turn on a lock, macOS checks your identity. Palettes never receives your fingerprint or password.</li><li><strong>Files and folders:</strong> Palettes opens only files you choose or copy yourself.</li><li><strong>Open at login:</strong> only if you turn it on.</li></ul>
 <p>Text and QR codes in images are recognized on your Mac, using Apple's built-in technology. Images are never uploaded.</p>
-<h2>Purchases</h2>
-<p>Palettes Pro is sold through the Mac App Store. Apple handles payment, the trial, renewals, cancellations, refunds and Family Sharing, under Apple's own privacy policy. We never receive your name, your Apple Account or your payment details. Apple shares with developers only sales totals that don't identify you.</p>
 <h2>Children</h2>
 <p>Palettes does not collect personal information from anyone, including children.</p>
 <h2>Deleting your data</h2>
@@ -73,7 +76,7 @@ a:focus-visible{outline:3px solid var(--focus);outline-offset:4px;border-radius:
 </main>
 <footer class="wrap site-footer">
 <a class="brand" href="index.html"><img src="assets/logo.svg" width="28" height="28" alt=""><span>Palettes</span></a>
-<nav aria-label="Footer"><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="mailto:paletteclipboard@gmail.com">Contact</a></nav>
+<nav aria-label="Footer"><a href="support.html">Support</a><a href="releases.html">Release Notes</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="mailto:paletteclipboard@gmail.com">Contact</a></nav>
 <p>© 2026 Palettes Efficient Clipboard</p>
 </footer>
 </body>
